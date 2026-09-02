@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Datasets and Large Data Files (>100MB)
+nbaiot/
+*.csv
+*.zip
+*.tar.gz
+*.gz
+*.parquet
+processed/*.csv
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
